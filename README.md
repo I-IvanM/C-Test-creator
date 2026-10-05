@@ -10,7 +10,8 @@ A Telegram bot for creating and practicing C-Tests. The bot can convert user-pro
 
 ## Usage
 
-To try the project in action, open the Telegram bot:@cTest_creator_bot
+To try the project in action, open the Telegram bot: @cTest_creator_bot in Telegram. 
+It is hosted on a server and runs around the clock.
 
 The bot provides two main functions:
 
@@ -19,7 +20,7 @@ The bot provides two main functions:
 
 ## Functionality
 
-A C-Test is a language assessment format in which a text is modified by removing the second half of every second word, except for very short words. The test taker has to reconstruct the missing parts using the context of the text, grammar, and vocabulary.
+A C-Test is a language assessment format in which a text is modified by removing the second half of every second word, except for very short words and the first sentence. The student has to reconstruct the missing parts using the context of the text, grammar, and vocabulary.
 
 ### Text to C-Test
 
