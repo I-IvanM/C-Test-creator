@@ -271,7 +271,7 @@ async def generate_text(language: str, level: str, wishes: str) -> str:
     
     try:
         response = await client.responses.create(
-            model="gpt-5-mini",
+            model="gpt-6-luna",
             input=prompt
         )
     except Exception:
